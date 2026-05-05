@@ -1,0 +1,1 @@
+Before a function need to differntiable it must be continuous
